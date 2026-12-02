@@ -48,3 +48,4 @@
 ||googlevideo.com^
 ||youtube.com^
 ||youtu.be^
+||www.youtube.com^

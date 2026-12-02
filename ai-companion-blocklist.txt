@@ -45,7 +45,3 @@
 ||wsupai.app^
 ||yodayo.com^
 ||yourcrush.ai^
-||googlevideo.com^
-||youtube.com^
-||youtu.be^
-||www.youtube.com^
